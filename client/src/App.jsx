@@ -2,7 +2,7 @@
 import { useState, useEffect, useCallback } from 'react';
 import './App.css';
 
-const API_URL = 'http://localhost:3000/api/students';
+const API_URL = import.meta.env.VITE_API_URL;
 
 function App() {
   const [students, setStudents] = useState([]);
